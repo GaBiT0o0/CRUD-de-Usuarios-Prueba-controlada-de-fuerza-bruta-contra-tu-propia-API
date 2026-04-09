@@ -1,0 +1,4 @@
+fastapi>=0.100
+sqlmodel>=0.0.8
+uvicorn>=0.20
+requests>=2.0
